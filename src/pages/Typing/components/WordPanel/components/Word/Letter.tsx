@@ -33,7 +33,7 @@ const Letter: React.FC<LetterProps> = ({ letter, state = 'normal', visible = tru
       } pr-0.8 duration-0 dark:text-opacity-80`}
       style={{ fontSize: fontSizeConfig.foreignFont.toString() + 'px' }}
     >
-      {visible ? letter : '_'}
+      {visible ? letter : <span className="text-blue-500 dark:text-blue-400 font-bold">_</span>}
     </span>
   )
 }
